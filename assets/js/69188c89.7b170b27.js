@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[423],{2508:s=>{s.exports=JSON.parse('{"label":"scala users","permalink":"/blog/tags/scala-users","allTagsPath":"/blog/tags","count":1}')}}]);
