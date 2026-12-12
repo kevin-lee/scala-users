@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkwebsite)?globalThis.webpackChunkwebsite:globalThis.webpackChunkwebsite=[]).push([[947],{6600(e){e.exports=JSON.parse('{"authors":[{"name":"Kevin Lee","title":"Coder","url":"https://github.com/kevin-lee","imageURL":"https://github.com/kevin-lee.png","key":"kevin-lee","page":null,"count":1}]}')}}]);

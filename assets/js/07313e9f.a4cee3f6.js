@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[765],{1034:e=>{e.exports=JSON.parse('{"label":"Dead Software Engineers Society","permalink":"/blog/tags/dead-software-engineers-society","allTagsPath":"/blog/tags","count":1}')}}]);
