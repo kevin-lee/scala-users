@@ -1,5 +1,8 @@
 # scala-users
 
+> [!IMPORTANT]
+> This repo is moved to [dead-software-engineers-society/scala-users](https://github.com/dead-software-engineers-society/scala-users), and it won't be maintained here. So please use [dead-software-engineers-society/scala-users](https://github.com/dead-software-engineers-society/scala-users) instead.
+
 A website that lists companies that are known to use Scala: https://scala-users.dses.io/
 
 Each company has a public source that shows its Scala use: its engineering blog, its GitHub organization or repository, its careers page or a job ad on its job board, a conference talk, a vendor case study, or the official adopter list of ZIO or of Typelevel Cats.
